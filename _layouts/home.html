@@ -16,7 +16,7 @@
     <link href='{{ site.baseurl }}/assets/stylesheets/give.css' rel="stylesheet" type="text/css">
 
     {% include common/libraries.html %}
-    <script src="/assets/javascripts/quotes.js"></script>
+    <script src="{{ "/assets/javascripts/quotes.js" | relative_url }}"></script>
 </head>
 
 <body>
@@ -54,7 +54,7 @@
           <a class="btn-enter btn-dark" title="{{ site.data.i18n[site.lang].enter_blog }}" href="{{ site.paths.philippines | relative_url }}">Philippines</a>
       </h1>
         <a href="https://www.facebook.com/BeBoldStreetMinistry">
-          <img src="/assets/images/theme/facebook-connect.png">
+          <img src="{{ "/assets/images/theme/facebook-connect.png" | relative_url }}">
         </a>
         {% include home/dark_menu.html %}
 

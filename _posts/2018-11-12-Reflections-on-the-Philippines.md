@@ -20,4 +20,4 @@ We are grateful to the donors who made this trip possible.  We were able to have
 
 We are beginning to shift gears now that we are back.  We are looking for support for the beautiful Filipino nation.  They are the most amazing people who endure heartbreak with a smile and only show love.  I can't wait to be back on the ground.  Hearing more stories, meeting more individuals, and watching God transform more souls.
 
-Check out the beginning of the new campaign.  [Philippines 2019](http://www.beboldstreetministries.org/philippines)
+Check out the beginning of the new campaign.  [Philippines 2019]({{ "/philippines" | relative_url }})

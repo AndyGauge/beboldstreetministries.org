@@ -21,8 +21,8 @@ sass:
   style: compressed
 
 # Site Data
-url: http://beboldstreetministries.org
-baseurl:
+url: https://andygauge.github.io
+baseurl: /beboldstreetministries.org
 title: Be Bold Street Ministries
 description: "Spreading the gospel of Jesus by providing for his children."
 keywords: 'ministry jesus homeless'
